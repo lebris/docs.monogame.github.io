@@ -24,4 +24,28 @@ https://github.com/MonoGame/docs.monogame.github.io/blob/main/articles/tutorials
 
 The diff is missing here https://docs.monogame.net/articles/tutorials/building_2d_games/11_input_management/index.html#updating-the-core-class but line to highlights are correct in the file.
 
-Borken highlight here https://docs.monogame.net/articles/tutorials/building_2d_games/11_input_management/index.html#updating-the-game1-class
+Broken highlight here https://docs.monogame.net/articles/tutorials/building_2d_games/11_input_management/index.html#updating-the-game1-class
+
+https://docs.monogame.net/articles/tutorials/building_2d_games/12_collision_detection/index.html#adding-collision-to-our-game
+ - No highlight visible here but it is declared in md
+ - A diff between the file from Chapter 11 and Chapter 12 show changes in lines 240 and 244 (but nothing to do with the chapter subjet, this is vibration) 
+```diff
+    private void CheckGamePadInput()
+    {
+        GamePadInfo gamePadOne = Input.GamePads[(int)PlayerIndex.One];
+
+        // If the A button is held down, the movement speed increases by 1.5
+        // and the gamepad vibrates as feedback to the player.
+        float speed = MOVEMENT_SPEED;
+        if (gamePadOne.IsButtonDown(Buttons.A))
+        {
+            speed *= 1.5f;
+-            gamePadOne.SetVibration(1.0f, TimeSpan.FromSeconds(1));
++            GamePad.SetVibration(PlayerIndex.One, 1.0f, 1.0f);
+        }
+        else
+        {
+-            gamePadOne.StopVibration();
++            GamePad.SetVibration(PlayerIndex.One, 0.0f, 0.0f);
+        }
+```

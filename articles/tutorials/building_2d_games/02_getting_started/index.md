@@ -174,7 +174,7 @@ Open a new *Terminal* window and execute the following commands:
 brew install p7zip
 brew install --cask wine-stable
 xattr -dr com.apple.quarantine "/Applications/Wine Stable.app"
-wget -qO- https://monogame.net/downloads/net8_mgfxc_wine_setup.sh | bash
+wget -qO- https://monogame.net/downloads/net9_mgfxc_wine_setup.sh | bash
 ```
 
 > [!NOTE]
@@ -186,7 +186,7 @@ Open a new *Terminal* window and execute the following commands:
 
 ```sh
 sudo apt-get update && sudo apt-get install -y curl p7zip-full wine64
-wget -qO- https://monogame.net/downloads/net8_mgfxc_wine_setup.sh | bash  
+wget -qO- https://monogame.net/downloads/net9_mgfxc_wine_setup.sh | bash 
 ```
 
 > [!NOTE]
